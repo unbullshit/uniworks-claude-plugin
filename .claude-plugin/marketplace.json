@@ -1,0 +1,12 @@
+{
+  "name": "uniworks",
+  "owner": { "name": "Uniworks" },
+  "description": "The official Uniworks plugin for Claude Code.",
+  "plugins": [
+    {
+      "name": "uniworks",
+      "source": "./",
+      "description": "Checks at every session start that the folder is connected to Uniworks, so the team rules are loaded, and readies a project with /uniworks:setup."
+    }
+  ]
+}
