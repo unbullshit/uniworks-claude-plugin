@@ -17,7 +17,7 @@ report that running the connect line again switches it to `uniworks`.
 - **Yes:** go on.
 - **No**, or the key was refused. Connect this folder with a device key: in Uniworks, open the Space ›
   Connections and press **Connect a device**. Then run the line it shows, here in this folder:
-  `npx @uniworks/wsync-cli@latest connect XXXX-XXXX`. It registers `uniworks` for this folder only. Personal
+  `npx uniworks@latest connect XXXX-XXXX`. It registers `uniworks` for this folder only. Personal
   tokens (Settings › Apps) are turned off and no longer connect.
 
   Then run `/mcp` to reconnect (or start a new session) and continue from step 2. If the tools are still missing,

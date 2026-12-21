@@ -19,7 +19,7 @@ It was `unhuman@unhuman` from `unbullshit/unhuman-claude-plugin` before 0.6.0: u
 `unhuman`) still checks out; running the connect line again switches it to `uniworks`.
 
 Then connect the folder with a device key: in Uniworks, open the Space › Connections, press **Connect a device**
-and run the line it shows in the folder: `npx @uniworks/wsync-cli@latest connect XXXX-XXXX`. Personal tokens are
+and run the line it shows in the folder: `npx uniworks@latest connect XXXX-XXXX`. Personal tokens are
 turned off; each folder connects with its own device key.
 
 Run `/uniworks:setup` in the folder to finish.
@@ -42,4 +42,4 @@ The Uniworks plugin for Codex (`apps/codex-plugin`) carries the same guards and 
 Claude Code and Node ≥ 22. The scripts have no dependencies; nothing is installed and no hook runs `npx`.
 
 This repository is a mirror. The source lives in the Uniworks monorepo (`apps/claude-plugin`) and is versioned
-on its own, apart from `@uniworks/wsync-cli`.
+on its own, apart from the `uniworks` CLI.
