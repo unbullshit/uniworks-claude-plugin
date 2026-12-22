@@ -1,6 +1,6 @@
 {
   "name": "uniworks",
-  "version": "0.7.1",
+  "version": "0.8.0",
   "description": "Uniworks for Claude Code: checks at every session start that this folder is connected to Uniworks, so the team rules are loaded, registers a saved personal token once, and readies a project with /uniworks:setup. Two optional guards (protect-project-config, no-ai-trace) are off until switched on in ~/.uniworks/plugin.json.",
   "author": { "name": "Uniworks" },
   "homepage": "https://uniworks.cloud",
